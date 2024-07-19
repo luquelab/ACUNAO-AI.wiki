@@ -1,4 +1,4 @@
-Welcome to the ACUNAO wiki!
+# Welcome to the ACUNAO wiki!
 
 ## Description
 An AI assistant as a domain expert of the lab’s documents that has the ability to answer users’ queries accurately. The user must be able to trust the answers given by the AI assistant and give input in order for the AI assistant to continuously learn how to better respond to users’ queries. 
