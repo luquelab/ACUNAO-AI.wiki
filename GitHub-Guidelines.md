@@ -1,5 +1,3 @@
-# GitHub Guidelines
-
 The following content is adapted and organized from the resources listed in the references section.
 
 ## Branch Naming Conventions
