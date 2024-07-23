@@ -8,6 +8,9 @@ Due to the rapid growth of AI, especially since the launch of ChatGPT, there has
 ## Wiki Purpose
 The purpose is this wiki is to set guidelines for GitHub practices and document issues, solutions, and ideas. Examples of good wikis can be found here: https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file
 
+## Testing Document
+As of July 23, 2024, testing has been done using the `ips-revised-handbook-2022-2023.pdf` on questions found in this Excel sheet: [link to Excel sheet](https://miamiedu.sharepoint.com/:x:/r/sites/U-LINKAI/Shared%20Documents/General/progress/2024-07-03_report_prototype_one/supporting_files/[questionstest.xlsx](https://miamiedu.sharepoint.com/:x:/r/sites/U-LINKAI/Shared%20Documents/General/progress/2024-07-03_report_prototype_one/supporting_files/questionstest.xlsx?d=w56d9ad4f5c32481c9e45d01bd787f6d1&csf=1&web=1&e=KCNJT4)?d=w56d9ad4f5c32481c9e45d01bd787f6d1&csf=1&web=1&e=KCNJT4)
+
 ## Installation
 To set up ACUNAO AI locally, follow these steps:
 
